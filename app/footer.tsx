@@ -58,7 +58,6 @@ export default function FooterPage() {
               <circle cx="12" cy="11" r="2.2" />
             </svg>
             <span>Zorrow Tech IT Solutions PVT LTD</span>
-            <span className="text-white/50 text-xs">↗</span>
           </a>
         </div>
       </div>
@@ -70,7 +69,7 @@ export default function FooterPage() {
           {/* Left: Brand Logo */}
           <div className="md:col-span-5 lg:col-span-5">
             <a href="#" className="inline-flex items-center gap-2.5 group">
-              <svg
+              {/* <svg
                 viewBox="0 0 24 24"
                 fill="none"
                 className="h-5 w-5 text-white transition-transform duration-500 group-hover:rotate-90"
@@ -82,7 +81,7 @@ export default function FooterPage() {
                 <line x1="2" y1="12" x2="22" y2="12" />
                 <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
                 <line x1="19.07" y1="4.93" x2="4.93" y2="19.07" />
-              </svg>
+              </svg> */}
               <span className="text-[19px] sm:text-[21px] font-semibold tracking-tight text-white">
                 Emerald Travels
               </span>

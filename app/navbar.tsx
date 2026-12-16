@@ -65,7 +65,7 @@ export default function NavPage() {
         {/* Logo */}
         <div className="flex h-full items-center border-r border-white/15 px-6 sm:px-10 md:px-12">
           <a href="/" className="flex items-center gap-2.5 group">
-            <svg
+            {/* <svg
               viewBox="0 0 24 24"
               fill="none"
               className="h-5 w-5 text-white transition-transform duration-300 group-hover:rotate-90"
@@ -77,7 +77,7 @@ export default function NavPage() {
               <line x1="2" y1="12" x2="22" y2="12" />
               <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
               <line x1="19.07" y1="4.93" x2="4.93" y2="19.07" />
-            </svg>
+            </svg> */}
 
             <span className="text-[20px] font-semibold tracking-tight text-white">
                Emerald Travels
@@ -124,7 +124,7 @@ export default function NavPage() {
             href="#contacts"
             className="rounded-full bg-[#65D68A] px-6 py-3 text-[13px] font-semibold text-[#102016] transition-all duration-200 hover:bg-white hover:scale-105"
           >
-            Book Now ↗
+            Book Now 
           </a>
         </div>
 
@@ -194,7 +194,7 @@ export default function NavPage() {
               onClick={() => setMenuOpen(false)}
               className="block w-full rounded-full bg-[#65D68A] px-6 py-4 text-center font-semibold text-[#101713]"
             >
-              Book Now ↗
+              Book Now 
             </a>
           </div>
         </div>
